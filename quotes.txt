@@ -1,3 +1,9 @@
+Ousterhout introduces the term "tactical tornado" for a programmer who churns out tons of working but overly complex code that doesn't fit well into the existing system. -- Russ Cox (https://www.acm.org/articles/people-of-acm/2026/russ-cox)
+
+The AI agents can produce working code, just as energetic fresh engineers can, but far too often the result is more complex than it needs to be. -- Russ Cox (https://www.acm.org/articles/people-of-acm/2026/russ-cox)
+
+I expect the impact of AI to he like the impact of all the other changes in computing: many small steps that add up over time to something qualitatively different, not the single incomprehensible leap that some people are hyping. -- Russ Cox (https://www.acm.org/articles/people-of-acm/2026/russ-cox)
+
 Just exactly _what_ was written by the AI? That matters. The code? The CL description? And who has responsibility for maintenance. This is a very slippery slope. Be careful on your first step. I recommend simply saying, no. -- Rob Pike, Feb 4, 2026 (https://groups.google.com/g/golang-dev/c/4Li4Ovd_ehE/m/kHLU9qgJDwAJ)
 
 AI is okay at building everything from scratch, but it is *really* good at gluing together high quality, well documented, and proven components -- Mitchell Hashimoto (https://mitchellh.com/writing/building-block-economy)
