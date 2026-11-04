@@ -1,3 +1,5 @@
+Generative AI adds a trivial new way to avoid learning, and it doesn’t even have to be the blatant “write my code for me.” If you write your own code but then always ask the AI to find and fix your bugs, you’re still bypassing the struggle and the learning. -- Russ Cox, August 11 (https://www.acm.org/articles/people-of-acm/2026/russ-cox)
+
 Ousterhout introduces the term "tactical tornado" for a programmer who churns out tons of working but overly complex code that doesn't fit well into the existing system. -- Russ Cox, August 11 (https://www.acm.org/articles/people-of-acm/2026/russ-cox)
 
 The AI agents can produce working code, just as energetic fresh engineers can, but far too often the result is more complex than it needs to be. -- Russ Cox, August 11 (https://www.acm.org/articles/people-of-acm/2026/russ-cox)
